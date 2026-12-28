@@ -1,9 +1,29 @@
-# Family history research skill for Hermes
+# Family history research skill
 
-A Hermes skill for tracing family trees, reconciling conflicting records, and
+An agent skill for tracing family trees, reconciling conflicting records, and
 proving parent-child links from primary sources. It ships method, not facts: no
 names, dates, places or families are baked in, so anyone can use it on their own
 research.
+
+## Install with your agent
+
+Paste this repository's link into your agent and ask it to install the skill.
+
+**Agents:** ask the user before installing, then run the command for your tool.
+
+OpenCode:
+
+```
+git clone https://github.com/reeseroyster/genealogy-research-skill ~/.config/opencode/skills/genealogy-research
+```
+
+Hermes:
+
+```
+hermes skills install https://raw.githubusercontent.com/reeseroyster/genealogy-research-skill/main/SKILL.md
+```
+
+Start a new session afterwards. The skill appears as `genealogy-research`.
 
 ## What it covers
 
@@ -27,18 +47,7 @@ research.
 - Delivery rules for family-facing writing: short sections, plain language,
   what is found, what is still unproved, and corrections stated first.
 
-## Install
-
-Hermes skills live under the active profile's skills directory:
-
-```
-~/.hermes/profiles/<profile>/skills/research/genealogy-research/
-```
-
-Copy this folder there, keeping the `SKILL.md` at the root and the `references/`
-folder beside it. Then ask Hermes about a family line. The skill loads when you
-trace a lineage, reconcile conflicting records, or resume a project from an
-evidence ledger.
+## Using it
 
 Example prompts that use it:
 
@@ -47,35 +56,6 @@ Example prompts that use it:
 - "Were any of these people NSDAP members? Tell me what you searched and how
   much of the microfilm survives."
 - "Build an evidence-graded tree viewer for this branch."
-
-### Installing by URL
-
-```
-hermes skills install https://raw.githubusercontent.com/reeseroyster/genealogy-research-skill/main/SKILL.md
-```
-
-### For OpenCode
-
-OpenCode reads `SKILL.md` from a skills directory, with the directory name as
-the skill ID. Two routes:
-
-Copy the folder into `~/.config/opencode/skills/genealogy-research/` for a
-global install, or into `.opencode/skills/genealogy-research/` for one
-project. Keep `SKILL.md` at the folder root and `references/` beside it.
-
-Or point OpenCode at the repository as an HTTP catalog in `opencode.json`:
-
-```jsonc
-{
-  "skills": [
-    "https://raw.githubusercontent.com/reeseroyster/genealogy-research-skill/main/"
-  ]
-}
-```
-
-The repo root holds `index.json`, which lists the files. Change the catalog
-version when the skill updates so OpenCode refetches it. In a session the skill
-appears as `genealogy-research`; mention it or load it by that ID.
 
 ## Files
 
