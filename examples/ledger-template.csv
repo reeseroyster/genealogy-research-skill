@@ -1,0 +1,3 @@
+Branch,Subject,Assessment,Source,Evidence,Next check,URL
+County Parish,Example Person (d. 18xx),probable,"Parish register volume 3, page 41, entry 12","Baptism 12 Mar 18xx with parents named in the entry, plus house number and the father's trade.","Read the marriage entry to confirm the spouse's parents and test whether the same couple appears again.","https://example.org/record/123"
+County Civil,Another Person (d. 19xx),documented,"State death certificate, certificate 4567","Death 4 Jun 19xx, parents named, informant named, residence matches the 19xx census.","Compare the birth date with the census age and check for a same-name collision.","https://example.org/record/456"
