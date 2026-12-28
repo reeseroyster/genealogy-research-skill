@@ -37,7 +37,7 @@ Start a new session afterwards. The skill appears as `genealogy-research`.
 - The six-point contradiction check, including same-name collisions, timeline
   sanity, circular sources, OCR versus scan images, handwritten registers, and
   append-only audit trails.
-- Fan-out research across branches and across register pages, with mandatory
+- Fan-out research across branches, with mandatory
   re-reading of every claimed hit by the lead before it enters the ledger.
 - Evidence-graded interactive viewers: a five-view archive explorer (fan chart,
   pedigree and kin, artifacts gallery with dark lightbox, timeline, offline map,
@@ -66,7 +66,7 @@ references/brick-wall-strategies.md   what to try when the direct record is miss
 references/nsdap-membership-cards.md  the NARA A3340 membership-card recipe
 references/visual-tree.md    the evidence-graded viewer and its hosting rules
 references/family-photos.md  finding, checking and publishing photos
-references/matricula-browsing.md  reading Matricula volumes in bulk
+references/matricula-browsing.md  Matricula rules: people only, no scripts
 examples/ledger-template.csv  the evidence-ledger columns, empty and safe to copy
 ```
 
